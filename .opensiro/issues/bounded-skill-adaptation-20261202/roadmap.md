@@ -13,7 +13,7 @@
 - Profile / Skills: 0.2.4 / 0.3.8
 - Accepted Profile version: 0.2.4
 - Accepted Methodology version: 0.3.8
-- Upstream protocol: https://github.com/opensiro/upstream/commit/7035c3dedda2b0e64dd9595316cd5e7ea4fa37b1
+- Upstream protocol: https://github.com/opensiro/upstream/commit/1ed6fadf165adc7971de05f20367d7269434c899
 ## Rights and authority
 MIT; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/CONTRIBUTING.md permits forks, no CLA/DCO or AI ban found in inspected rules. Fork admin/push verified. Initial PAUSE/DORMANT outside #58; owner RESUME 2026-12-03, ACTIVE/ALLOW (event in fork metadata). Human starts every brief per https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/loop.md; no after-STOP continuation.
 ## Existing work / overlap
@@ -29,7 +29,8 @@ Accepted same-ref re-review [#3733](https://github.com/opensiro/vsm-harness-inde
 - S5 disposition: NO_TARGET — P deliberate human direction.
 ## Capability priority
 - Priority rationale: Existing A/C modes need no duplicate; S4 reuses prospective skill lifecycle, S5 parent retained.
-- Target transition: S4=P -> S4=C
+- Target transition: S4=P -> S4=C(P)
+- Parent mode witness: Existing distinct P mode: human chooses whether and which external revision to adopt after reviewing upstream change; updates pinned files and UPSTREAM.md, regenerates roles and checks, with the selected revision bound to later work. Evidence: https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md#L63-L111; accepted Index re-review #3734. Preserve manual default and verify an operator-selected pinned update still binds in a later brief without autonomous selection; native fixture NOT_RUN.
 - P0: Optional first-party bounded adaptation delegation in a project role/brief; reuse skill import, checks and role binding with an apply/retain receipt.
 - P1 dependencies: Explicit candidate/license/tool envelope, staged full-bundle review, rollback and native fixtures.
 - P2 optional: NONE
@@ -52,9 +53,9 @@ Matched manual vs composed update fixture; count human decisions, review/check, 
 ## Delivery and publication
 - Proposal-stage decision: GO
 - Research disposition: NEEDS_EVIDENCE
-- Proposed validation: formwork check/demo/test plus proposed offline select/retain, stale digest, revoked envelope, ambiguous license, extra assets and rollback fixtures; verify later binding.
+- Proposed validation: formwork check/demo/test plus proposed offline select/retain, stale digest, revoked envelope, ambiguous license, extra assets and rollback fixtures; verify later binding and unchanged manual parent-mode choice, binding and checks.
 - Validation state: NOT_RUN
-- Proposal falsifier: Equivalent native C or absent discretionary choice or binding.
+- Proposal falsifier: Equivalent native C or absent discretionary choice or binding, or loss of the distinct manual parent mode.
 - Result: NEEDS_EVIDENCE
 - External issue: DRAFT — NOT PUBLISHED
 Fork Issues disabled; original blank Issue enabled, no effective template or required fields. No code change or regrade.

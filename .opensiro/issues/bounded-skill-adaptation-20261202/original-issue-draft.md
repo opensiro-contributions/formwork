@@ -31,7 +31,7 @@ In Opensiro's Skills notation, `A` is agent-owned closure; `C` is a function-spe
 ## Why this particular construction?
 
 **Whole-repository prioritization:** Reuse current operational, coordination, management and review paths; preserve human direction. S4 has a concrete prospective skill lifecycle. Maintainer preference: NOT_STATED.
-**Construction hypothesis:** S4=P -> S4=C, proposed future constructor, not a shipped feature or new Index grade.
+**Construction hypothesis:** S4=P -> S4=C(P), a proposed future classification if both modes are supported and operationally closed, not a shipped feature or new Index grade. The new developer-composable C mode would coexist with the existing human-owned P mode: the human decides whether and which revision to adopt, updates pinned files and provenance, and regenerates roles/checks so the skill is bound to subsequent work. [Manual update and binding recipe](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md#L63-L111). This is preservation of an existing mode, not a second feature.
 **Native building blocks:** Project-role generation, skill binding, UPSTREAM.md, existing brief/report and review/check workflow. The [skill-provenance check](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/check/checks/skill-provenance#L6-L26) verifies local recorded hashes, not upstream truth, compatibility or licensing applicability.
 **Minimal proposed addition:** An opt-in adaptation authority contract for a developer-composed project role: allow it to choose update, retain or abstain among explicitly permitted pinned candidates, and bind the chosen outcome to a checked effect and return receipt. Reuse existing machinery rather than add a general controller.
 **Scope exclusions:** No arbitrary skill installation, new scheduler, expanded role tools, policy edits, or continuation past STOP. The human approves the envelope and starts each new brief; manual selection remains the default.
@@ -40,10 +40,10 @@ In Opensiro's Skills notation, `A` is agent-owned closure; `C` is a function-spe
 
 1. A human-approved adaptation brief specifies candidates, permitted files, scope, license constraints and expiry or revocation; the project role chooses among permitted alternatives based on evidence.
 2. Stage and independently review permitted files and compatibility. Use existing provenance records, role generation and checks to apply only the selected pinned revision or retain the baseline. Record the actual bound revision or rollback and return evidence to current project control. The next human-approved brief can use the resulting skill.
-3. Proposed offline acceptance fixtures: changed compatibility evidence leads to update or retain; stale base, revoked authority, ambiguous license, extra unreviewed files or failed checks leave the baseline intact. Confirm later role binding and preserve the existing human-owned workflow. Native tests NOT_RUN.
+3. Proposed offline acceptance fixtures: changed compatibility evidence leads to update or retain; stale base, revoked authority, ambiguous license, extra unreviewed files or failed checks leave the baseline intact. Confirm later role binding. With delegation disabled, independently verify that a human-selected pinned revision still reaches later role binding through the existing manual recipe and checks. Native tests NOT_RUN.
 
 **Hypothesized benefit:** Fewer repeated human revision choices in a tightly bounded adaptation brief; not measured or evidence of demand.
-**How to falsify:** An existing supported composition already provides the same decision ownership and return, or the proposal still requires human per-revision selection, fails to affect subsequent binding, violates reserved decisions, or adds unjustified complexity.
+**How to falsify:** An existing supported composition already provides the same decision ownership and return, or the proposal still requires human per-revision selection, fails to affect subsequent binding, violates reserved decisions, removes the existing parent-governed update path, or adds unjustified complexity.
 **Cost status:** NOT_MEASURED. Compare the same native manual and delegated fixtures before asserting savings.
 
 ## Feedback requested

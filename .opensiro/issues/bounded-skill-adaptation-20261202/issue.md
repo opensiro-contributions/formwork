@@ -1,4 +1,4 @@
-# Formwork — S4=P -> S4=C (Opensiro roadmap)
+# Formwork — S4=P -> S4=C(P) (Opensiro roadmap)
 **PLAN_ONLY · proposal-stage GO · research NEEDS_EVIDENCE · DRAFT — NOT PUBLISHED**
 **One-sentence proposal:** Optional first-party bounded adaptation delegation in a project role/brief; reuse skill import, checks and role binding with an apply/retain receipt.
 **Canonical decision receipt:** [roadmap.md](roadmap.md)
@@ -26,7 +26,9 @@ A autonomous owner; C developer-composable autonomous ownership; P parent-govern
 **Deliberate exclusions / methodology challenge:** Preserve human direction, budget and next-brief go; no after-STOP continuation.
 **Contributor / maintainer interests (OPTIONAL):** NOT_STATED.
 ## 2. Selected construction hypothesis and operator outcome
-**Target transition:** S4=P -> S4=C
+**Target transition:** S4=P -> S4=C(P)
+
+**Mode preservation:** Existing distinct P mode: human chooses whether and which external revision to adopt after reviewing upstream change; updates pinned files and UPSTREAM.md, regenerates roles and checks, with the selected revision bound to later work. Evidence: https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md#L63-L111; accepted Index re-review #3734. Preserve manual default and verify an operator-selected pinned update still binds in a later brief without autonomous selection; native fixture NOT_RUN. The new C mode is optional; preservation of P is part of P0, not a separate P2 feature.
 **Function-specific disturbance:** HYPOTHETICAL external revision may improve later work or introduce incompatible instructions.
 **Proposed C capability (P0):** Optional first-party bounded adaptation delegation in a project role/brief; reuse skill import, checks and role binding with an apply/retain receipt.
 **Best native operator alternative:** Manual diff/license choice, pinned copy, provenance, roles/check; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md

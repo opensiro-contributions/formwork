@@ -3,7 +3,11 @@ Canonical storage opensiro-contributions/formwork@opensiro/meta:.opensiro/issues
 Human [issue.md](issue.md); receipt [roadmap.md](roadmap.md). PLAN_ONLY; **DRAFT — NOT PUBLISHED**.
 ## 1. Function-specific construction boundary and methodology checks
 **Source and mode boundary:** 11cf438ccad29a5f4f64e575552bcec3dd34e61f; installed Claude Code project, optional operations, excludes dogfood and maintainer governance.
-**Target transition:** S4=P -> S4=C
+**Target transition:** S4=P -> S4=C(P)
+
+**Distinct mode witnesses:**
+- P (existing): Existing distinct P mode: human chooses whether and which external revision to adopt after reviewing upstream change; updates pinned files and UPSTREAM.md, regenerates roles and checks, with the selected revision bound to later work. Evidence: https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md#L63-L111; accepted Index re-review #3734. Preserve manual default and verify an operator-selected pinned update still binds in a later brief without autonomous selection; native fixture NOT_RUN.
+- C (proposed): developer-composed project role selects update/retain/abstain under explicit bounded adaptation authority; independent review and conditional installation/checks return actual binding to subsequent operation. Both modes are separately selectable, not simultaneous decision ownership. Preserve manual selection when delegation is disabled; future positive, negative and compatibility fixtures remain NOT_RUN.
 **Six-function dependencies (S1/S2/S3/S3*/S4/S5):** S1 later skill use; S2 avoid concurrent edits; S3 approved brief/budget; S3* review; S4 future capability; S5 human owns scope. See [roadmap.md](roadmap.md).
 **Function witness:** External revision vs later role needs; human owns revision choice today; role generator/check are effect/enforcement.
 **Counterfactual owner test:** Without selector, human chooses or no update; no C choice.
