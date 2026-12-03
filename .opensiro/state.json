@@ -2,8 +2,8 @@
   "schema_version": 1,
   "original_repository": "makariim/formwork",
   "working_fork": "opensiro-contributions/formwork",
-  "attention": "DORMANT",
-  "owner_control": "PAUSE",
-  "last_event_id": null,
-  "updated_at": "2026-12-02T16:42:12.604316+00:00"
+  "attention": "ACTIVE",
+  "owner_control": "ALLOW",
+  "last_event_id": "2026-12-03T140435Z--owner-resume-formwork",
+  "updated_at": "2026-12-03T14:04:35+00:00"
 }

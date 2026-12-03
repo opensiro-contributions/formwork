@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-03T140435Z--owner-resume-formwork",
+  "recorded_at": "2026-12-03T14:04:35+00:00",
+  "actor": "xLagerFeuer",
+  "kind": "DECISION",
+  "decision": "RESUME",
+  "evidence_urls": [
+    "https://github.com/opensiro/vsm-harness-index/pull/3734"
+  ],
+  "next_action": "Owner current-conversation explicit RESUME makariim/formwork; ACTIVE/ALLOW for revised roadmap preparation only; separate exact Issue approval required."
+}
