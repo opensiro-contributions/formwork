@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-03T161011Z--formwork-original-issue-published",
+  "recorded_at": "2026-12-03T16:10:11Z",
+  "actor": "xLagerFeuer (AI-assisted Siro VM)",
+  "kind": "EXTERNAL_ORIGINAL_ISSUE_PUBLISHED",
+  "decision": "PUBLICATION_VERIFIED_READBACK",
+  "case_id": "bounded-skill-adaptation-20261202",
+  "original_issue_url": "https://github.com/makariim/formwork/issues/1",
+  "title_sha256": "27d1b4ad09339d6b75b93e9935851224bab6cbb9b4dc292cfe699559c27c53af",
+  "body_sha256": "d4d2408a576744286c2102c96d4071520aaff31b4fe917de352683fc1c5cb8f5",
+  "approved_case_ref": "9cce52387e57d92f45ceece0064dc9b9fe873181",
+  "evidence_urls": [
+    "https://github.com/makariim/formwork/issues/1",
+    "https://github.com/opensiro-contributions/formwork/commit/9cce52387e57d92f45ceece0064dc9b9fe873181"
+  ],
+  "next_action": "Observe original maintainer feedback; separate consent required for any further external communication."
+}
