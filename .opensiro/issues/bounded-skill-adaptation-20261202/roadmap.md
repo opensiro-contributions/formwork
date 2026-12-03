@@ -60,7 +60,7 @@ Fork Issues disabled; original blank Issue enabled, no effective template or req
 - Publication review source HEAD: 11cf438ccad29a5f4f64e575552bcec3dd34e61f
 - Publication review action: original_issue
 - Publication review destination: https://github.com/makariim/formwork
-- Publication review title SHA256: e55f89616e7ff2b5fa9a4b34bbaf417e0350c0bbabf4209b8d3bd607a5d4117d
-- Publication review history SHA256: 8331bb9d84a7445237210b3195feeb15bf01ef0b0086d11a3ee9adb79f323d0f
+- Publication review title SHA256: 27d1b4ad09339d6b75b93e9935851224bab6cbb9b4dc292cfe699559c27c53af
+- Publication review history SHA256: bf9a930436de4096ab96110669b277044ef838fd8cc690cc47cb7c47d4955b14
 - Publication review resolution: NEW_DISTINCT_OUTCOME
 - Publication review rationale: Bounded live Issue/PR lists and candidate search returned zero, Discussions disabled; named upstream-old archive at 5e641ec9401b40800080791b2e490491522b1734 returned no matching records; no provider unverified entries, no observed maintainer feedback, not global novelty proof. Existing native role and skill recipe already implement installation/checks, but accepted Index #3734 establishes no supported agent-owned binding adaptation decision. Distinct hypothetical result is a project role choosing and effecting an in-envelope revision or retain without human per-revision selection while preserving human next-brief go. Manual baseline remains preferred outside scope. Owner decides promotion. See https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md and https://github.com/opensiro/vsm-harness-index/pull/3734.
