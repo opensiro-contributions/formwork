@@ -13,8 +13,8 @@ Human [issue.md](issue.md); receipt [roadmap.md](roadmap.md). PLAN_ONLY; **DRAFT
 **Original native workflow:** Manual choice, copy, UPSTREAM.md, roles/check; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md
 **Closest existing solution:** Local SHA and license presence, not commit truth, suitability or whole bundle: https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/check/checks/skill-provenance
 **Relevant original Issues/PRs:** Bounded all-state lists returned no entries; Discussions disabled; not exhaustive history proof.
-**On-top distinctness:** Add decision contract and bounded effect, not generic notification.
-**Source ambiguity / rights blockers:** Full-bundle staged review is proposed. PAUSE/DORMANT after initial bootstrap; no outreach until RESUME.
+**On-top distinctness:** Add first-party opt-in adaptation authorization/return contract for existing project-role constructor, not a generic controller. Index re-review #3734 retained P after checking existing composition; reversible staging choices do not establish future-binding S4 authority. See https://github.com/opensiro/vsm-harness-index/pull/3734 and https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/rules/core.md#L29-L44. No independent secondary assessment or prototype.
+**Source ambiguity / rights blockers:** Full-bundle staged review is proposed. Owner RESUME recorded; exact public approval still required.
 | Link | Track A | Track B | Falsifier |
 | --- | --- | --- | --- |
 | Choice | Manual | Role-bound staged selector | Only reports |
@@ -29,7 +29,7 @@ Human [issue.md](issue.md); receipt [roadmap.md](roadmap.md). PLAN_ONLY; **DRAFT
 **Explicit non-goals:** No autonomous next brief, policy edit, arbitrary fetch/execution, expanding role tools or other runtimes.
 **Implementation dependency graph:** Approved envelope/staged manifest/review -> discretionary choice -> apply/retain and binding readback -> validation.
 ## 4. Priorities, optional alternative and stopping rules
-**P0 and P1:** Opt-in bounded skill-revision selection within one operator-approved brief, with checked binding and apply/retain receipt. Explicit candidate/license/tool envelope, staged full-bundle review, rollback and native fixtures.
+**P0 and P1:** Optional first-party bounded adaptation delegation in a project role/brief; reuse skill import, checks and role binding with an apply/retain receipt. Explicit candidate/license/tool envelope, staged full-bundle review, rollback and native fixtures.
 **P2:** NONE
 **Alternative path:** Manual update outside envelope or ambiguous terms.
 **Stop:** No lawful delegation, equivalent native C, incompatible binding or unreviewable bundle.
@@ -51,7 +51,7 @@ All proposed, NOT_RUN.
 **Validation state:** NOT_RUN
 **Ownership of truth:** Profile semantics, Skills methodology, Index historical grades, maintainer decision, [roadmap.md](roadmap.md) case receipt.
 **Cost status:** NOT_MEASURED
-**Next permitted action:** Owner RESUME; history and destination/template reconciliation, exact approval; no implementation.
+**Next permitted action:** Complete history and native destination verification, exact owner approval; no implementation.
 **Human backlink:** [issue.md](issue.md)
 **case receipt:** [roadmap.md](roadmap.md)
 **AI disclosure:** AI-assisted; no native test or independent review presumed.

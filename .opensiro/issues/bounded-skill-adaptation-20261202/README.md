@@ -1,3 +1,3 @@
 # Formwork — bounded skill adaptation
-Original makariim/formwork, fork opensiro-contributions/formwork; 11cf438ccad29a5f4f64e575552bcec3dd34e61f; https://github.com/opensiro/vsm-harness-index/blob/790a0237f4e95e700654a6dd122ea00b7879a599/assessments/fo/formwork.md.
-[issue.md](issue.md) · [constructor-sufficiency.md](constructor-sufficiency.md) · [roadmap.md](roadmap.md). GO / NEEDS_EVIDENCE; PAUSE/DORMANT initial bootstrap; public Issue NOT PUBLISHED.
+Original makariim/formwork, fork opensiro-contributions/formwork; 11cf438ccad29a5f4f64e575552bcec3dd34e61f; https://github.com/opensiro/vsm-harness-index/blob/3c8cf89217a36b73e4c1a381c03354474b0e957d/assessments/fo/formwork.md.
+[issue.md](issue.md) · [constructor-sufficiency.md](constructor-sufficiency.md) · [roadmap.md](roadmap.md). GO / NEEDS_EVIDENCE; ACTIVE/ALLOW after owner RESUME; public Issue NOT PUBLISHED.

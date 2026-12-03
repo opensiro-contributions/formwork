@@ -2,20 +2,21 @@
 ## Identity and pins
 - Original repository: makariim/formwork
 - Original HEAD: 11cf438ccad29a5f4f64e575552bcec3dd34e61f
-- Observed at: 2026-12-02
-- Accepted Index assessment: https://github.com/opensiro/vsm-harness-index/blob/790a0237f4e95e700654a6dd122ea00b7879a599/assessments/fo/formwork.md
-- Accepted assessment blob SHA: b167376330e6492f2ba5397512d882261f8c230c
+- Observed at: 2026-12-03
+- Accepted Index assessment: https://github.com/opensiro/vsm-harness-index/blob/3c8cf89217a36b73e4c1a381c03354474b0e957d/assessments/fo/formwork.md
+- Accepted assessment blob SHA: f6746dcc1a803a26fd957459f0c25eaaa065c023
 - Accepted review ref: 11cf438ccad29a5f4f64e575552bcec3dd34e61f
-- Accepted reviewed at: 2026-12-01
+- Accepted reviewed at: 2026-12-02
 - System in focus: Installed Claude Code project and optional operations pack, excluding kit dogfood and maintainer governance.
 - Accepted VSM vector: S1=A · S2=C · S3=C(P) · S3*=C · S4=P · S5=P
 - Receipt contract: proposal-gate
 - Profile / Skills: 0.2.4 / 0.3.8
-- Upstream protocol: https://github.com/opensiro/upstream/commit/6281adbff6ba8303f9b17db55c7166e02ac21bf6
+- Upstream protocol: https://github.com/opensiro/upstream/commit/7035c3dedda2b0e64dd9595316cd5e7ea4fa37b1
 ## Rights and authority
-MIT; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/CONTRIBUTING.md permits forks, no CLA/DCO or AI ban found in inspected rules. Fork admin/push verified. Initial PAUSE/DORMANT outside #58. Human starts every brief per https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/loop.md; no after-STOP continuation.
+MIT; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/CONTRIBUTING.md permits forks, no CLA/DCO or AI ban found in inspected rules. Fork admin/push verified. Initial PAUSE/DORMANT outside #58; owner RESUME 2026-12-03, ACTIVE/ALLOW (event in fork metadata). Human starts every brief per https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/loop.md; no after-STOP continuation.
 ## Existing work / overlap
 Bounded all-state original Issue/PR lists returned no entries; Discussions disabled. Manual update and checker limits: https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/check/checks/skill-provenance.
+Accepted same-ref re-review [#3733](https://github.com/opensiro/vsm-harness-index/issues/3733) / [#3734](https://github.com/opensiro/vsm-harness-index/pull/3734), merged 2026-12-03, retains P; native project-role constructor and import recipe do not expose lawful distinct autonomous adaptation authority. Core rule distinguishes reversible choices from binding future decisions; director/brief/report preserve human ownership. A reversible staging choice does not establish a binding S4 loop. Reuse existing role, provenance, check, review and brief machinery; add an explicit opt-in exception scoped to vetted skill revisions and an effect/return contract. [Core rules](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/rules/core.md#L29-L44); [director](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/roles/method/director.md#L16-L28); [brief](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/templates/brief.md#L81-L88). No native run or independent secondary review.
 ## Function ownership
 - Repository-wide source map: https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/FORMWORK.md; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/roles/method/lead.md; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/roles/method/director.md; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/operations/README.md; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/roles/method/reviewer.md; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/guard/protected-files; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork_cli/__init__.py; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/check/checks/skill-provenance; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/test_build.py; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/CONTRIBUTING.md.
 - S1 disposition: NO_TARGET — A worker implements/checks.
@@ -27,7 +28,7 @@ Bounded all-state original Issue/PR lists returned no entries; Discussions disab
 ## Capability priority
 - Priority rationale: Existing A/C modes need no duplicate; S4 reuses prospective skill lifecycle, S5 parent retained.
 - Target transition: S4=P -> S4=C
-- P0: Opt-in bounded skill-revision selection within one operator-approved brief, with checked binding and apply/retain receipt.
+- P0: Optional first-party bounded adaptation delegation in a project role/brief; reuse skill import, checks and role binding with an apply/retain receipt.
 - P1 dependencies: Explicit candidate/license/tool envelope, staged full-bundle review, rollback and native fixtures.
 - P2 optional: NONE
 - Proposed C construction: Human approves a brief and candidate envelope; composed role chooses retain or vetted pinned revision or abstains; independent staged review and scoped installer check terms, full bundle, scope and base digest, regenerate roles and run checks, return installed revision or rollback. Later human-approved brief uses selected skill. No per-choice human decision inside envelope or new policy/next-brief power.
@@ -36,7 +37,7 @@ Bounded all-state original Issue/PR lists returned no entries; Discussions disab
 ## Parallel contribution-on-top review
 - Evaluation object: External revision selection for existing role-bound project skills.
 - Existing-work overlap: Manual selection, license/diff review, UPSTREAM.md, roles/check shipped; checker hashes local skill and license but cannot verify commit, suitability or whole bundle.
-- Our on-top contribution: Staged candidate manifest, discretionary selector, checked apply/retain/abstain receipt.
+- Our on-top contribution: Minimal first-party delegation contract for a developer-composed project role: explicit bounded authority to commit update/retain/abstain and checked binding/return receipt; reuse existing staged import and review; no new general controller.
 - Incremental benefit: HYPOTHETICAL fewer repeated human choices, no measured benefit.
 - Decision scope: Optional S4 construction, not adoption decision.
 ## Implementation options
@@ -54,4 +55,12 @@ Matched manual vs composed update fixture; count human decisions, review/check, 
 - Proposal falsifier: Equivalent native C or absent discretionary choice or binding.
 - Result: NEEDS_EVIDENCE
 - External issue: DRAFT — NOT PUBLISHED
-Fork Issues disabled; original channel and publication history not yet reconciled; RESUME needed. No code change or regrade.
+Fork Issues disabled; original blank Issue enabled, no effective template or required fields. No code change or regrade.
+
+- Publication review source HEAD: 11cf438ccad29a5f4f64e575552bcec3dd34e61f
+- Publication review action: original_issue
+- Publication review destination: https://github.com/makariim/formwork
+- Publication review title SHA256: e55f89616e7ff2b5fa9a4b34bbaf417e0350c0bbabf4209b8d3bd607a5d4117d
+- Publication review history SHA256: 8331bb9d84a7445237210b3195feeb15bf01ef0b0086d11a3ee9adb79f323d0f
+- Publication review resolution: NEW_DISTINCT_OUTCOME
+- Publication review rationale: Bounded live Issue/PR lists and candidate search returned zero, Discussions disabled; named upstream-old archive at 5e641ec9401b40800080791b2e490491522b1734 returned no matching records; no provider unverified entries, no observed maintainer feedback, not global novelty proof. Existing native role and skill recipe already implement installation/checks, but accepted Index #3734 establishes no supported agent-owned binding adaptation decision. Distinct hypothetical result is a project role choosing and effecting an in-envelope revision or retain without human per-revision selection while preserving human next-brief go. Manual baseline remains preferred outside scope. Owner decides promotion. See https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md and https://github.com/opensiro/vsm-harness-index/pull/3734.
