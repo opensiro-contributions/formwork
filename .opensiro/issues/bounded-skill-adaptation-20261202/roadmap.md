@@ -11,6 +11,8 @@
 - Accepted VSM vector: S1=A · S2=C · S3=C(P) · S3*=C · S4=P · S5=P
 - Receipt contract: proposal-gate
 - Profile / Skills: 0.2.4 / 0.3.8
+- Accepted Profile version: 0.2.4
+- Accepted Methodology version: 0.3.8
 - Upstream protocol: https://github.com/opensiro/upstream/commit/7035c3dedda2b0e64dd9595316cd5e7ea4fa37b1
 ## Rights and authority
 MIT; https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/CONTRIBUTING.md permits forks, no CLA/DCO or AI ban found in inspected rules. Fork admin/push verified. Initial PAUSE/DORMANT outside #58; owner RESUME 2026-12-03, ACTIVE/ALLOW (event in fork metadata). Human starts every brief per https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/loop.md; no after-STOP continuation.
